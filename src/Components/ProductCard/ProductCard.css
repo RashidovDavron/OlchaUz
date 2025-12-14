@@ -1,0 +1,31 @@
+.productCard:hover{
+  box-shadow:0 10px 20px 0 rgb(0, 0, 0, 0.3);
+}
+
+.productImg{
+  max-width: 100%;
+  height: auto;
+}
+
+.priceMonth{
+  background-color: red;
+  padding: 1px 8px;
+  border-radius: 8px;
+  display: inline-block;
+  color: white;
+}
+
+.title{
+  font-size: 18px;
+}
+
+
+.productCard .btn{
+  display: block;
+}
+
+@media screen and (min-width: 1200px) {
+  .productCol{
+    width: 20% ;
+  }
+}
